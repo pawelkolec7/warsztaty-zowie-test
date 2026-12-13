@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "zowie": {
+      "type": "http",
+      "url": "${ZOWIE_MCP_URL}",
+      "headers": {
+        "Authorization": "Bearer ${ZOWIE_TOKEN}"
+      }
+    }
+  }
+}
