@@ -1,34 +1,33 @@
 ---
 name: voice-check
-description: Użyj, gdy trzeba ocenić, jak agent brzmi przez telefon, albo po każdej zmianie agenta. Słowa kluczowe: brzmi źle, za długo, nienaturalnie, sprawdź głos, voice, ton, czy to dobrze brzmi.
+description: Use to review how the agent sounds on the phone, and after every agent change. Keywords (PL/EN): brzmi źle, za długo, nienaturalnie, sprawdź głos, ton, czy to dobrze brzmi, sounds wrong, too long, unnatural, check voice, voice, tone.
 ---
 
 # Voice check
 
-Dla każdej sprawdzanej wypowiedzi agenta przejdź checklistę.
-Przy każdym ❌ podaj od razu poprawioną wersję.
+Run the checklist for every agent utterance under review.
+For every ❌, give a corrected version right away. The agent speaks Polish, so corrections stay in Polish.
 
-## Checklista
+## Checklist
 
-| # | Kryterium | ✅ gdy |
+| # | Criterion | ✅ when |
 |---|---|---|
-| 1 | Długość | max 2 zdania, ~25 słów na turę |
-| 2 | Formatowanie | zero markdownu, list, emoji, linków, nawiasów |
-| 3 | Liczby i daty | do wymówienia: „szesnastego grudnia”, „dwieście złotych”, nie „16.12”, „200 zł” |
-| 4 | Pytania | jedno pytanie naraz, na końcu tury |
-| 5 | Potwierdzanie | kluczowe dane (imię, numer, data, kwota) są powtórzone klientowi |
-| 6 | Eskalacja | jasny warunek i zdanie przekazania do człowieka |
+| 1 | Length | max 2 sentences, ~25 words per turn |
+| 2 | Formatting | no markdown, lists, emoji, links or brackets |
+| 3 | Numbers and dates | speakable: „szesnastego grudnia”, „dwieście złotych”, not „16.12”, „200 zł” |
+| 4 | Questions | one question at a time, at the end of the turn |
+| 5 | Confirmation | key data (name, number, date, amount) is repeated back to the customer |
+| 6 | Escalation | a clear condition and a sentence for handing over to a human |
 
-## Format wyniku
+## Output format
 
 ```
-Wypowiedź: "<cytat>"
-1 Długość ✅
-3 Liczby ❌ → "<poprawiona wersja>"
+Utterance: "<quote>"
+1 Length ✅
+3 Numbers ❌ → "<corrected version>"
 ...
 ```
 
-Na końcu sekcja **Top 3 poprawki**: trzy zmiany o największym wpływie, od najważniejszej.
-Dla głębszej oceny możesz zlecić subagenta `voice-reviewer`.
+End with a **Top 3 fixes** section: the three changes with the biggest impact, most important first.
 
-Gotowe, gdy: każda wypowiedź ma 6 ocen ✅/❌, każdy ❌ ma poprawkę i jest lista Top 3 poprawki.
+Done when: every utterance has 6 ✅/❌ ratings, every ❌ has a fix, and the Top 3 fixes list is there.
