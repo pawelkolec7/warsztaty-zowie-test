@@ -34,7 +34,7 @@ skills-lock.json    wersje skilli pobranych z zewnątrz
 |---|---|
 | `agent-change` | zmiana agenta w Zowie: prompt, flow, wiedza |
 | `voice-check` | sprawdzenie, jak agent brzmi przez telefon |
-| `ship-change` | commit, branch i PR |
+| `ship-change` | commit i push zmian |
 | `router` | podpowiada, którego skilla użyć |
 | `grilling` | przepytanie z planu, gdy decyzje są niejasne |
 | `diagnosing-bugs` | szukanie przyczyny, gdy coś działa źle |
