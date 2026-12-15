@@ -41,3 +41,5 @@ skills-lock.json    wersje skilli pobranych z zewnątrz
 | `writing-for-agents` | jak pisać skille |
 | `agent-browser` | sterowanie przeglądarką |
 | `find-skills` | szukanie nowych skilli |
+
+test
